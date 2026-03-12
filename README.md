@@ -85,3 +85,28 @@ Sample upload file:
 ## Scripts
 - Generate base 500 vocab list: `node scripts/generate_vocab.mjs`
 - Build themed chapters + manifest: `node scripts/build_chapters.mjs`
+
+## CI/CD Pipelines
+- `Quality Checks` workflow:
+  - Runs on push/PR for `develop` and `main`
+  - Lints HTML + JS and performs JS syntax check
+- `Deploy Pipelines` workflow:
+  - `develop` branch:
+    - Runs validation and packages a deployment artifact
+    - Marks deployment in the `development` environment
+  - `main` branch:
+    - Runs validation and deploys to GitHub Pages using the `production` environment
+  - Manual run is supported via `workflow_dispatch` with target `development` or `production`
+
+### Recommended Git Flow
+1. Create feature branches from `develop`
+2. Merge feature branch -> `develop` (dev pipeline runs)
+3. Merge `develop` -> `main` for production release
+4. `main` deploys to production automatically
+
+### GitHub Setup
+1. In repo settings, set **Pages** source to **GitHub Actions**
+2. Create environments:
+   - `development`
+   - `production`
+3. Add required reviewers on `production` environment for deployment approval (recommended)
