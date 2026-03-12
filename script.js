@@ -157,11 +157,6 @@ function toLocalDateKey(date) {
   return `${y}-${m}-${d}`;
 }
 
-function parseLocalDateKey(key) {
-  const [y, m, d] = key.split('-').map(Number);
-  return new Date(y, m - 1, d);
-}
-
 function recordStudyActivity() {
   const todayKey = toLocalDateKey(new Date());
   state.activity.days[todayKey] = true;
@@ -173,9 +168,7 @@ function getCurrentStreakDays() {
   let streak = 0;
   let cursor = new Date();
 
-  while (true) {
-    const key = toLocalDateKey(cursor);
-    if (!days[key]) break;
+  while (days[toLocalDateKey(cursor)]) {
     streak += 1;
     cursor.setDate(cursor.getDate() - 1);
   }
@@ -750,8 +743,8 @@ function parseCsvLine(line) {
 
 function csvEscape(value) {
   const text = value == null ? '' : String(value);
-  if (/[\",\\n]/.test(text)) {
-    return `\"${text.replace(/\"/g, '\"\"')}\"`;
+  if (/[",\n]/.test(text)) {
+    return `"${text.replace(/"/g, '""')}"`;
   }
   return text;
 }
