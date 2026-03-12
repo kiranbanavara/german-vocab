@@ -110,3 +110,20 @@ Sample upload file:
    - `development`
    - `production`
 3. Add required reviewers on `production` environment for deployment approval (recommended)
+
+### Develop Preview (GitHub-only)
+`develop` auto-publishes a static preview to the `gh-pages-dev` branch via workflow `Deploy Develop Preview Branch`.
+
+- Preview branch URL (code view):
+  - https://github.com/kiranbanavara/german-vocab/tree/gh-pages-dev
+
+To test this preview as a hosted site (manual, because GitHub Pages supports one source per repo):
+1. Repo Settings -> Pages
+2. Switch source from `GitHub Actions` to `Deploy from a branch`
+3. Choose branch `gh-pages-dev` and folder `/ (root)`
+4. Open `https://kiranbanavara.github.io/german-vocab/`
+5. After testing, switch back to `GitHub Actions` for production pipeline
+
+Recommended usage:
+- Day-to-day dev preview: use `gh-pages-dev` branch output
+- Production hosting: keep Pages on `GitHub Actions` + `main`
