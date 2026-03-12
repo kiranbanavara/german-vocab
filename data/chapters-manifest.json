@@ -1,0 +1,28 @@
+{
+  "builtIn": [
+    {
+      "id": "work-career",
+      "title": "Work & Career",
+      "description": "Professional communication, tasks, productivity, and workplace topics.",
+      "count": 500,
+      "file": "./data/chapter-work-career.json",
+      "source": "built-in"
+    },
+    {
+      "id": "daily-life",
+      "title": "Daily Life & Travel",
+      "description": "Everyday routines, logistics, services, travel, and practical communication.",
+      "count": 500,
+      "file": "./data/chapter-daily-life.json",
+      "source": "built-in"
+    },
+    {
+      "id": "society-culture",
+      "title": "Society & Culture",
+      "description": "Society, media, policy, values, and social interactions.",
+      "count": 500,
+      "file": "./data/chapter-society-culture.json",
+      "source": "built-in"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>German B2 Flashcards</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <h1>German B2 Flashcards</h1>
+        <p>Chapter-based flashcards with known-word learning and chapter quizzes.</p>
+      </header>
+
+      <section class="panel nav-panel" aria-label="Navigation">
+        <div class="tabs">
+          <button id="tabStudyBtn" type="button" class="tab-btn active">Study</button>
+          <button id="tabQuizBtn" type="button" class="tab-btn">Quiz</button>
+          <button id="tabAdminBtn" type="button" class="tab-btn">Admin</button>
+        </div>
+        <div class="quick-actions">
+          <span id="currentChapterPill" class="pill">Chapter: -</span>
+          <button id="changeChapterBtn" type="button">Reselect Chapter</button>
+          <button id="openQuizBtn" type="button">Start Quiz</button>
+        </div>
+      </section>
+
+      <section id="chapterPickerPanel" class="panel chapter-picker hidden" aria-label="Chapter picker">
+        <h2>Select Study Chapter</h2>
+        <div class="chapter-row">
+          <span>Chapter</span>
+          <div id="chapterRadioList" class="chapter-list" role="radiogroup" aria-label="Available chapters"></div>
+        </div>
+        <div class="chapter-row">
+          <button id="switchChapterBtn" type="button">Load Chapter</button>
+          <button id="cancelChapterPickerBtn" type="button">Cancel</button>
+        </div>
+        <p id="chapterMeta" class="muted">Choose a chapter to continue.</p>
+      </section>
+
+      <section id="studyStatsPanel" class="panel study-stats" aria-label="Study progress">
+        <span id="streakText" class="pill">Streak: 0 days</span>
+        <span id="masteryText" class="pill">Mastery: 0%</span>
+        <span id="levelText" class="pill">New 0 | Learning 0 | Review 0</span>
+      </section>
+
+      <section id="studyControls" class="panel controls" aria-label="Flashcard controls">
+        <button id="prevBtn" type="button">Previous</button>
+        <button id="flipBtn" type="button">Flip</button>
+        <button id="nextBtn" type="button">Next</button>
+        <button id="knownBtn" type="button">Mark Known</button>
+        <button id="shuffleBtn" type="button">Shuffle</button>
+        <button id="loadMoreBtn" type="button">Load 25 More</button>
+      </section>
+
+      <section class="status" aria-live="polite">
+        <span id="progressText">Loading...</span>
+      </section>
+
+      <section class="stage-wrap">
+        <article id="flashcard" class="flashcard" tabindex="0" role="button" aria-label="Flashcard. Press Enter to flip.">
+          <div class="flashcard-inner">
+            <div class="card-face card-front">
+              <p class="label">German</p>
+              <h2 id="frontWord">-</h2>
+              <p id="frontMeta">-</p>
+            </div>
+            <div class="card-face card-back">
+              <p class="label">Meaning + Usage</p>
+              <p><strong>English:</strong> <span id="backEnglish">-</span></p>
+              <p><strong>German usage:</strong> <span id="backUsage">-</span></p>
+            </div>
+          </div>
+        </article>
+
+        <section id="quizStage" class="quiz-stage hidden" aria-label="Quiz section">
+          <h2>Quiz (10 Questions)</h2>
+          <p class="muted">Select chapters for this quiz:</p>
+          <div id="quizChapterPicker" class="quiz-picker"></div>
+          <div class="quiz-actions">
+            <button id="startQuizBtn" type="button">Generate 10 Questions</button>
+            <button id="backToStudyBtn" type="button">Back to Study</button>
+          </div>
+
+          <div id="quizCard" class="quiz-card hidden">
+            <p id="quizProgress" class="label">Question</p>
+            <h3 id="quizPrompt">-</h3>
+            <div id="quizOptions" class="quiz-options"></div>
+            <p id="quizFeedback" class="muted"></p>
+            <button id="nextQuizBtn" type="button" class="hidden">Next Question</button>
+          </div>
+
+          <div id="quizResult" class="quiz-result hidden"></div>
+        </section>
+
+        <section id="adminPanel" class="admin-panel hidden" aria-label="Admin functions">
+          <h2>Admin</h2>
+          <p class="muted">Upload additional chapter files (JSON or CSV). Chapter selection is handled via the Reselect button.</p>
+          <div class="upload-row">
+            <label for="chapterUpload">Upload chapter file</label>
+            <input id="chapterUpload" type="file" accept="application/json,text/csv,.csv" />
+            <button id="importChapterBtn" type="button">Import Chapter</button>
+          </div>
+          <div class="upload-row">
+            <span>Download current chapter</span>
+            <button id="downloadJsonBtn" type="button">Download JSON</button>
+            <button id="downloadCsvBtn" type="button">Download CSV</button>
+          </div>
+          <p class="muted">JSON format: <code>{"id","title","description","cards":[...]}</code></p>
+          <p class="muted">CSV headers: <code>id,word,article,english,type,usage</code> (required: <code>word,english,usage</code>).</p>
+          <p id="adminMessage" class="muted">No uploads yet.</p>
+
+          <button id="adminDoneBtn" type="button">Done</button>
+        </section>
+      </section>
+
+      <footer class="hint">
+        <p>Tip: known words are remembered and pushed later in future runs.</p>
+      </footer>
+    </main>
+
+    <script type="module" src="./script.js"></script>
+  </body>
+</html>

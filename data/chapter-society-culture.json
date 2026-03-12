@@ -1,0 +1,4508 @@
+{
+  "id": "society-culture",
+  "title": "Society & Culture",
+  "description": "Society, media, policy, values, and social interactions.",
+  "count": 500,
+  "cards": [
+    {
+      "id": "society-culture-1",
+      "word": "Vertrag",
+      "article": "der",
+      "english": "contract",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Der Vertrag spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-2",
+      "word": "Vereinbarung",
+      "article": "die",
+      "english": "agreement",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben die Vereinbarung heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-3",
+      "word": "Voraussetzung",
+      "article": "die",
+      "english": "requirement",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne die Voraussetzung können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-4",
+      "word": "Herausforderung",
+      "article": "die",
+      "english": "challenge",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir die Herausforderung Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-5",
+      "word": "Verantwortung",
+      "article": "die",
+      "english": "responsibility",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Die Verantwortung spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-6",
+      "word": "Entscheidung",
+      "article": "die",
+      "english": "decision",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben die Entscheidung heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-7",
+      "word": "Fortschritt",
+      "article": "der",
+      "english": "progress",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne der Fortschritt können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-8",
+      "word": "Entwicklung",
+      "article": "die",
+      "english": "development",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir die Entwicklung Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-9",
+      "word": "Erfahrung",
+      "article": "die",
+      "english": "experience",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Die Erfahrung spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-10",
+      "word": "Eindruck",
+      "article": "der",
+      "english": "impression",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben der Eindruck heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-11",
+      "word": "Lösung",
+      "article": "die",
+      "english": "solution",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne die Lösung können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-12",
+      "word": "Ergebnis",
+      "article": "das",
+      "english": "result",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir das Ergebnis Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-13",
+      "word": "Möglichkeit",
+      "article": "die",
+      "english": "possibility",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Die Möglichkeit spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-14",
+      "word": "Gelegenheit",
+      "article": "die",
+      "english": "opportunity",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben die Gelegenheit heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-15",
+      "word": "Verbesserung",
+      "article": "die",
+      "english": "improvement",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne die Verbesserung können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-16",
+      "word": "Veränderung",
+      "article": "die",
+      "english": "change",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir die Veränderung Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-17",
+      "word": "Beziehung",
+      "article": "die",
+      "english": "relationship",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Die Beziehung spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-18",
+      "word": "Umgebung",
+      "article": "die",
+      "english": "environment",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben die Umgebung heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-19",
+      "word": "Diskussion",
+      "article": "die",
+      "english": "discussion",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne die Diskussion können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-20",
+      "word": "Meinung",
+      "article": "die",
+      "english": "opinion",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir die Meinung Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-21",
+      "word": "Aussage",
+      "article": "die",
+      "english": "statement",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Die Aussage spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-22",
+      "word": "Zustimmung",
+      "article": "die",
+      "english": "approval",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben die Zustimmung heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-23",
+      "word": "Vorschlag",
+      "article": "der",
+      "english": "proposal",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne der Vorschlag können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-24",
+      "word": "Anfrage",
+      "article": "die",
+      "english": "request",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir die Anfrage Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-25",
+      "word": "Antwort",
+      "article": "die",
+      "english": "response",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Die Antwort spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-26",
+      "word": "Ursache",
+      "article": "die",
+      "english": "cause",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben die Ursache heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-27",
+      "word": "Wirkung",
+      "article": "die",
+      "english": "effect",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne die Wirkung können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-28",
+      "word": "Bedingung",
+      "article": "die",
+      "english": "condition",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir die Bedingung Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-29",
+      "word": "Ausnahme",
+      "article": "die",
+      "english": "exception",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Die Ausnahme spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-30",
+      "word": "Regel",
+      "article": "die",
+      "english": "rule",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben die Regel heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-31",
+      "word": "Verhalten",
+      "article": "das",
+      "english": "behavior",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne das Verhalten können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-32",
+      "word": "Haltung",
+      "article": "die",
+      "english": "attitude",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir die Haltung Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-33",
+      "word": "Risiko",
+      "article": "das",
+      "english": "risk",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Das Risiko spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-34",
+      "word": "Vorteil",
+      "article": "der",
+      "english": "advantage",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben der Vorteil heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-35",
+      "word": "Nachteil",
+      "article": "der",
+      "english": "disadvantage",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne der Nachteil können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-36",
+      "word": "Zusammenhang",
+      "article": "der",
+      "english": "connection",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir der Zusammenhang Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-37",
+      "word": "Maßnahme",
+      "article": "die",
+      "english": "measure",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Die Maßnahme spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-38",
+      "word": "Abteilung",
+      "article": "die",
+      "english": "department",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben die Abteilung heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-39",
+      "word": "Bewerbung",
+      "article": "die",
+      "english": "application",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne die Bewerbung können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-40",
+      "word": "Qualifikation",
+      "article": "die",
+      "english": "qualification",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir die Qualifikation Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-41",
+      "word": "Fähigkeit",
+      "article": "die",
+      "english": "ability",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Die Fähigkeit spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-42",
+      "word": "Kompetenz",
+      "article": "die",
+      "english": "competence",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben die Kompetenz heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-43",
+      "word": "Kenntnis",
+      "article": "die",
+      "english": "knowledge",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne die Kenntnis können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-44",
+      "word": "Teilnahme",
+      "article": "die",
+      "english": "participation",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir die Teilnahme Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-45",
+      "word": "Zusammenarbeit",
+      "article": "die",
+      "english": "cooperation",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Die Zusammenarbeit spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-46",
+      "word": "Aufgabe",
+      "article": "die",
+      "english": "task",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben die Aufgabe heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-47",
+      "word": "Aufwand",
+      "article": "der",
+      "english": "effort",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne der Aufwand können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-48",
+      "word": "Leistung",
+      "article": "die",
+      "english": "performance",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir die Leistung Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-49",
+      "word": "Wirkung",
+      "article": "die",
+      "english": "impact",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Die Wirkung spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-50",
+      "word": "Beitrag",
+      "article": "der",
+      "english": "contribution",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben der Beitrag heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-51",
+      "word": "Nachfrage",
+      "article": "die",
+      "english": "demand",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne die Nachfrage können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-52",
+      "word": "Angebot",
+      "article": "das",
+      "english": "offer",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir das Angebot Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-53",
+      "word": "Markt",
+      "article": "der",
+      "english": "market",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Der Markt spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-54",
+      "word": "Branche",
+      "article": "die",
+      "english": "industry",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben die Branche heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-55",
+      "word": "Wirtschaft",
+      "article": "die",
+      "english": "economy",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne die Wirtschaft können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-56",
+      "word": "Verwaltung",
+      "article": "die",
+      "english": "administration",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir die Verwaltung Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-57",
+      "word": "Behörde",
+      "article": "die",
+      "english": "authority",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Die Behörde spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-58",
+      "word": "Vorschrift",
+      "article": "die",
+      "english": "regulation",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben die Vorschrift heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-59",
+      "word": "Genehmigung",
+      "article": "die",
+      "english": "approval permit",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne die Genehmigung können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-60",
+      "word": "Verfahren",
+      "article": "das",
+      "english": "procedure",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir das Verfahren Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-61",
+      "word": "Antrag",
+      "article": "der",
+      "english": "application request",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Der Antrag spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-62",
+      "word": "Unterlage",
+      "article": "die",
+      "english": "document",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben die Unterlage heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-63",
+      "word": "Information",
+      "article": "die",
+      "english": "information",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne die Information können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-64",
+      "word": "Hinweis",
+      "article": "der",
+      "english": "hint",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir der Hinweis Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-65",
+      "word": "Vorteil",
+      "article": "der",
+      "english": "benefit",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Der Vorteil spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-66",
+      "word": "Verpflichtung",
+      "article": "die",
+      "english": "obligation",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben die Verpflichtung heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-67",
+      "word": "Empfehlung",
+      "article": "die",
+      "english": "recommendation",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne die Empfehlung können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-68",
+      "word": "Strategie",
+      "article": "die",
+      "english": "strategy",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir die Strategie Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-69",
+      "word": "Konzept",
+      "article": "das",
+      "english": "concept",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Das Konzept spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-70",
+      "word": "Ziel",
+      "article": "das",
+      "english": "goal",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben das Ziel heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-71",
+      "word": "Priorität",
+      "article": "die",
+      "english": "priority",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne die Priorität können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-72",
+      "word": "Qualität",
+      "article": "die",
+      "english": "quality",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir die Qualität Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-73",
+      "word": "Menge",
+      "article": "die",
+      "english": "quantity",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Die Menge spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-74",
+      "word": "Unterschied",
+      "article": "der",
+      "english": "difference",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben der Unterschied heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-75",
+      "word": "Ähnlichkeit",
+      "article": "die",
+      "english": "similarity",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne die Ähnlichkeit können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-76",
+      "word": "Ursache",
+      "article": "die",
+      "english": "reason",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir die Ursache Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-77",
+      "word": "Einfluss",
+      "article": "der",
+      "english": "influence",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Der Einfluss spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-78",
+      "word": "Bedeutung",
+      "article": "die",
+      "english": "meaning",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben die Bedeutung heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-79",
+      "word": "Funktion",
+      "article": "die",
+      "english": "function",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne die Funktion können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-80",
+      "word": "Struktur",
+      "article": "die",
+      "english": "structure",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir die Struktur Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-81",
+      "word": "Methode",
+      "article": "die",
+      "english": "method",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Die Methode spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-82",
+      "word": "Technik",
+      "article": "die",
+      "english": "technique",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben die Technik heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-83",
+      "word": "Forschung",
+      "article": "die",
+      "english": "research",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne die Forschung können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-84",
+      "word": "Analyse",
+      "article": "die",
+      "english": "analysis",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir die Analyse Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-85",
+      "word": "Statistik",
+      "article": "die",
+      "english": "statistics",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Die Statistik spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-86",
+      "word": "Grundlage",
+      "article": "die",
+      "english": "basis",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben die Grundlage heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-87",
+      "word": "Perspektive",
+      "article": "die",
+      "english": "perspective",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne die Perspektive können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-88",
+      "word": "Situation",
+      "article": "die",
+      "english": "situation",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir die Situation Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-89",
+      "word": "Stimmung",
+      "article": "die",
+      "english": "mood",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Die Stimmung spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-90",
+      "word": "Erwartung",
+      "article": "die",
+      "english": "expectation",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben die Erwartung heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-91",
+      "word": "Erfahrung",
+      "article": "die",
+      "english": "expertise",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne die Erfahrung können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-92",
+      "word": "Erinnerung",
+      "article": "die",
+      "english": "memory",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir die Erinnerung Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-93",
+      "word": "Aufmerksamkeit",
+      "article": "die",
+      "english": "attention",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Die Aufmerksamkeit spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-94",
+      "word": "Gewohnheit",
+      "article": "die",
+      "english": "habit",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben die Gewohnheit heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-95",
+      "word": "Interesse",
+      "article": "das",
+      "english": "interest",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne das Interesse können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-96",
+      "word": "Motivation",
+      "article": "die",
+      "english": "motivation",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir die Motivation Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-97",
+      "word": "Erfolg",
+      "article": "der",
+      "english": "success",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Der Erfolg spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-98",
+      "word": "Misserfolg",
+      "article": "der",
+      "english": "failure",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben der Misserfolg heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-99",
+      "word": "Gelegenheit",
+      "article": "die",
+      "english": "chance",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne die Gelegenheit können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-100",
+      "word": "Unterstützung",
+      "article": "die",
+      "english": "support",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir die Unterstützung Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-101",
+      "word": "Betreuung",
+      "article": "die",
+      "english": "supervision",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Die Betreuung spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-102",
+      "word": "Schulung",
+      "article": "die",
+      "english": "training",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben die Schulung heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-103",
+      "word": "Weiterbildung",
+      "article": "die",
+      "english": "further education",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne die Weiterbildung können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-104",
+      "word": "Ausbildung",
+      "article": "die",
+      "english": "education",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir die Ausbildung Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-105",
+      "word": "Studium",
+      "article": "das",
+      "english": "degree studies",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Das Studium spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-106",
+      "word": "Prüfung",
+      "article": "die",
+      "english": "exam",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben die Prüfung heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-107",
+      "word": "Bewertung",
+      "article": "die",
+      "english": "evaluation",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne die Bewertung können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-108",
+      "word": "Rückmeldung",
+      "article": "die",
+      "english": "feedback",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir die Rückmeldung Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-109",
+      "word": "Verbesserung",
+      "article": "die",
+      "english": "enhancement",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Die Verbesserung spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-110",
+      "word": "Planung",
+      "article": "die",
+      "english": "planning",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben die Planung heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-111",
+      "word": "Umsetzung",
+      "article": "die",
+      "english": "implementation",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne die Umsetzung können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-112",
+      "word": "Durchführung",
+      "article": "die",
+      "english": "execution",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir die Durchführung Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-113",
+      "word": "Vorbereitung",
+      "article": "die",
+      "english": "preparation",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Die Vorbereitung spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-114",
+      "word": "Nachbereitung",
+      "article": "die",
+      "english": "follow-up",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben die Nachbereitung heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-115",
+      "word": "Zeitplan",
+      "article": "der",
+      "english": "schedule",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne der Zeitplan können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-116",
+      "word": "Frist",
+      "article": "die",
+      "english": "deadline",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir die Frist Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-117",
+      "word": "Verzögerung",
+      "article": "die",
+      "english": "delay",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Die Verzögerung spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-118",
+      "word": "Pünktlichkeit",
+      "article": "die",
+      "english": "punctuality",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben die Pünktlichkeit heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-119",
+      "word": "Zuverlässigkeit",
+      "article": "die",
+      "english": "reliability",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne die Zuverlässigkeit können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-120",
+      "word": "Sicherheit",
+      "article": "die",
+      "english": "security",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir die Sicherheit Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-121",
+      "word": "Gefahr",
+      "article": "die",
+      "english": "danger",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Die Gefahr spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-122",
+      "word": "Schutz",
+      "article": "der",
+      "english": "protection",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben der Schutz heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-123",
+      "word": "Gesundheit",
+      "article": "die",
+      "english": "health",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne die Gesundheit können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-124",
+      "word": "Ernährung",
+      "article": "die",
+      "english": "nutrition",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir die Ernährung Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-125",
+      "word": "Bewegung",
+      "article": "die",
+      "english": "physical activity",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Die Bewegung spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-126",
+      "word": "Umwelt",
+      "article": "die",
+      "english": "environment",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben die Umwelt heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-127",
+      "word": "Verbrauch",
+      "article": "der",
+      "english": "consumption",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne der Verbrauch können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-128",
+      "word": "Ressource",
+      "article": "die",
+      "english": "resource",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir die Ressource Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-129",
+      "word": "Nachhaltigkeit",
+      "article": "die",
+      "english": "sustainability",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Die Nachhaltigkeit spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-130",
+      "word": "Fortschritt",
+      "article": "der",
+      "english": "advancement",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben der Fortschritt heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-131",
+      "word": "Innovation",
+      "article": "die",
+      "english": "innovation",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne die Innovation können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-132",
+      "word": "Digitalisierung",
+      "article": "die",
+      "english": "digitalization",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir die Digitalisierung Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-133",
+      "word": "Anwendung",
+      "article": "die",
+      "english": "application",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Die Anwendung spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-134",
+      "word": "Gerät",
+      "article": "das",
+      "english": "device",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben das Gerät heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-135",
+      "word": "Ausstattung",
+      "article": "die",
+      "english": "equipment",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne die Ausstattung können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-136",
+      "word": "Verbindung",
+      "article": "die",
+      "english": "connection",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir die Verbindung Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-137",
+      "word": "Störung",
+      "article": "die",
+      "english": "disruption",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Die Störung spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-138",
+      "word": "Zugang",
+      "article": "der",
+      "english": "access",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben der Zugang heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-139",
+      "word": "Oberfläche",
+      "article": "die",
+      "english": "interface",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne die Oberfläche können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-140",
+      "word": "Datei",
+      "article": "die",
+      "english": "file",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir die Datei Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-141",
+      "word": "Daten",
+      "article": "die",
+      "english": "data",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Die Daten spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-142",
+      "word": "Datenschutz",
+      "article": "der",
+      "english": "data protection",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben der Datenschutz heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-143",
+      "word": "Privatsphäre",
+      "article": "die",
+      "english": "privacy",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne die Privatsphäre können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-144",
+      "word": "Kommunikation",
+      "article": "die",
+      "english": "communication",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir die Kommunikation Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-145",
+      "word": "Nachricht",
+      "article": "die",
+      "english": "message",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Die Nachricht spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-146",
+      "word": "Mitteilung",
+      "article": "die",
+      "english": "notice",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben die Mitteilung heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-147",
+      "word": "Diskussion",
+      "article": "die",
+      "english": "debate",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne die Diskussion können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-148",
+      "word": "Konflikt",
+      "article": "der",
+      "english": "conflict",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir der Konflikt Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-149",
+      "word": "Kompromiss",
+      "article": "der",
+      "english": "compromise",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Der Kompromiss spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-150",
+      "word": "Lösung",
+      "article": "die",
+      "english": "resolution",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben die Lösung heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-151",
+      "word": "Gerechtigkeit",
+      "article": "die",
+      "english": "justice",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne die Gerechtigkeit können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-152",
+      "word": "Verantwortung",
+      "article": "die",
+      "english": "accountability",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir die Verantwortung Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-153",
+      "word": "Freiheit",
+      "article": "die",
+      "english": "freedom",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Die Freiheit spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-154",
+      "word": "Gleichheit",
+      "article": "die",
+      "english": "equality",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben die Gleichheit heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-155",
+      "word": "Vielfalt",
+      "article": "die",
+      "english": "diversity",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne die Vielfalt können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-156",
+      "word": "Integration",
+      "article": "die",
+      "english": "integration",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir die Integration Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-157",
+      "word": "Kultur",
+      "article": "die",
+      "english": "culture",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Die Kultur spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-158",
+      "word": "Tradition",
+      "article": "die",
+      "english": "tradition",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben die Tradition heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-159",
+      "word": "Gewohnheit",
+      "article": "die",
+      "english": "custom",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne die Gewohnheit können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-160",
+      "word": "Sprache",
+      "article": "die",
+      "english": "language",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir die Sprache Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-161",
+      "word": "Ausdruck",
+      "article": "der",
+      "english": "expression",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Der Ausdruck spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-162",
+      "word": "Begriff",
+      "article": "der",
+      "english": "term",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben der Begriff heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-163",
+      "word": "Erklärung",
+      "article": "die",
+      "english": "explanation",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne die Erklärung können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-164",
+      "word": "Beschreibung",
+      "article": "die",
+      "english": "description",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir die Beschreibung Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-165",
+      "word": "Zusammenfassung",
+      "article": "die",
+      "english": "summary",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Die Zusammenfassung spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-166",
+      "word": "Abschnitt",
+      "article": "der",
+      "english": "section",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben der Abschnitt heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-167",
+      "word": "Inhalt",
+      "article": "der",
+      "english": "content",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne der Inhalt können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-168",
+      "word": "Quelle",
+      "article": "die",
+      "english": "source",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir die Quelle Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-169",
+      "word": "Vergleich",
+      "article": "der",
+      "english": "comparison",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Der Vergleich spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-170",
+      "word": "Einschätzung",
+      "article": "die",
+      "english": "assessment",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben die Einschätzung heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-171",
+      "word": "Entscheidung",
+      "article": "die",
+      "english": "resolution",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne die Entscheidung können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-172",
+      "word": "Verhältnis",
+      "article": "das",
+      "english": "ratio",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir das Verhältnis Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-173",
+      "word": "Reaktion",
+      "article": "die",
+      "english": "reaction",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Die Reaktion spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-174",
+      "word": "Anpassung",
+      "article": "die",
+      "english": "adaptation",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben die Anpassung heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-175",
+      "word": "Einführung",
+      "article": "die",
+      "english": "introduction",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne die Einführung können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-176",
+      "word": "Erweiterung",
+      "article": "die",
+      "english": "expansion",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir die Erweiterung Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-177",
+      "word": "Begrenzung",
+      "article": "die",
+      "english": "limitation",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Die Begrenzung spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-178",
+      "word": "Bereich",
+      "article": "der",
+      "english": "area",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben der Bereich heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-179",
+      "word": "Ebene",
+      "article": "die",
+      "english": "level",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne die Ebene können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-180",
+      "word": "Richtung",
+      "article": "die",
+      "english": "direction",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir die Richtung Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-181",
+      "word": "Entfernung",
+      "article": "die",
+      "english": "distance",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Die Entfernung spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-182",
+      "word": "Nähe",
+      "article": "die",
+      "english": "proximity",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben die Nähe heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-183",
+      "word": "Schwerpunkt",
+      "article": "der",
+      "english": "focus",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne der Schwerpunkt können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-184",
+      "word": "Herausforderung",
+      "article": "die",
+      "english": "difficulty",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir die Herausforderung Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-185",
+      "word": "Lösungsidee",
+      "article": "die",
+      "english": "solution idea",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Die Lösungsidee spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-186",
+      "word": "Erkenntnis",
+      "article": "die",
+      "english": "insight",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben die Erkenntnis heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-187",
+      "word": "Beobachtung",
+      "article": "die",
+      "english": "observation",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne die Beobachtung können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-188",
+      "word": "Voraussetzung",
+      "article": "die",
+      "english": "precondition",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir die Voraussetzung Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-189",
+      "word": "Entscheidungskraft",
+      "article": "die",
+      "english": "decisiveness",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Die Entscheidungskraft spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-190",
+      "word": "Selbstständigkeit",
+      "article": "die",
+      "english": "independence",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben die Selbstständigkeit heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-191",
+      "word": "Geduld",
+      "article": "die",
+      "english": "patience",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne die Geduld können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-192",
+      "word": "Konsequenz",
+      "article": "die",
+      "english": "consistency",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Im Kurs analysieren wir die Konsequenz Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-193",
+      "word": "Belastung",
+      "article": "die",
+      "english": "stress",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Die Belastung spielt in diesem Thema eine wichtige Rolle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-194",
+      "word": "Entlastung",
+      "article": "die",
+      "english": "relief",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Wir haben die Entlastung heute ausführlich besprochen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-195",
+      "word": "Zufriedenheit",
+      "article": "die",
+      "english": "satisfaction",
+      "type": "noun",
+      "usage": "In der Gesellschaft gilt: Ohne die Zufriedenheit können wir nicht weiterarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-196",
+      "word": "analysieren",
+      "article": null,
+      "english": "to analyze",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort analysieren.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-197",
+      "word": "beurteilen",
+      "article": null,
+      "english": "to assess",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar beurteilen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-198",
+      "word": "bewerten",
+      "article": null,
+      "english": "to evaluate",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu bewerten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-199",
+      "word": "begründen",
+      "article": null,
+      "english": "to justify",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut begründen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-200",
+      "word": "argumentieren",
+      "article": null,
+      "english": "to argue",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort argumentieren.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-201",
+      "word": "vergleichen",
+      "article": null,
+      "english": "to compare",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar vergleichen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-202",
+      "word": "diskutieren",
+      "article": null,
+      "english": "to discuss",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu diskutieren.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-203",
+      "word": "erläutern",
+      "article": null,
+      "english": "to explain",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut erläutern.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-204",
+      "word": "beschreiben",
+      "article": null,
+      "english": "to describe",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort beschreiben.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-205",
+      "word": "zusammenfassen",
+      "article": null,
+      "english": "to summarize",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar zusammenfassen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-206",
+      "word": "feststellen",
+      "article": null,
+      "english": "to determine",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu feststellen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-207",
+      "word": "erkennen",
+      "article": null,
+      "english": "to recognize",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut erkennen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-208",
+      "word": "annehmen",
+      "article": null,
+      "english": "to assume",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort annehmen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-209",
+      "word": "vermuten",
+      "article": null,
+      "english": "to suspect",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar vermuten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-210",
+      "word": "bestätigen",
+      "article": null,
+      "english": "to confirm",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu bestätigen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-211",
+      "word": "widerlegen",
+      "article": null,
+      "english": "to refute",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut widerlegen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-212",
+      "word": "überprüfen",
+      "article": null,
+      "english": "to verify",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort überprüfen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-213",
+      "word": "nachweisen",
+      "article": null,
+      "english": "to prove",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar nachweisen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-214",
+      "word": "entwickeln",
+      "article": null,
+      "english": "to develop",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu entwickeln.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-215",
+      "word": "verbessern",
+      "article": null,
+      "english": "to improve",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut verbessern.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-216",
+      "word": "verändern",
+      "article": null,
+      "english": "to change",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort verändern.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-217",
+      "word": "anpassen",
+      "article": null,
+      "english": "to adapt",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar anpassen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-218",
+      "word": "optimieren",
+      "article": null,
+      "english": "to optimize",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu optimieren.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-219",
+      "word": "erweitern",
+      "article": null,
+      "english": "to extend",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut erweitern.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-220",
+      "word": "begrenzen",
+      "article": null,
+      "english": "to limit",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort begrenzen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-221",
+      "word": "reduzieren",
+      "article": null,
+      "english": "to reduce",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar reduzieren.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-222",
+      "word": "steigern",
+      "article": null,
+      "english": "to increase",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu steigern.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-223",
+      "word": "sichern",
+      "article": null,
+      "english": "to secure",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut sichern.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-224",
+      "word": "schützen",
+      "article": null,
+      "english": "to protect",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort schützen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-225",
+      "word": "verhindern",
+      "article": null,
+      "english": "to prevent",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar verhindern.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-226",
+      "word": "vermeiden",
+      "article": null,
+      "english": "to avoid",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu vermeiden.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-227",
+      "word": "riskieren",
+      "article": null,
+      "english": "to risk",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut riskieren.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-228",
+      "word": "entscheiden",
+      "article": null,
+      "english": "to decide",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort entscheiden.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-229",
+      "word": "wählen",
+      "article": null,
+      "english": "to choose",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar wählen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-230",
+      "word": "empfehlen",
+      "article": null,
+      "english": "to recommend",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu empfehlen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-231",
+      "word": "vorschlagen",
+      "article": null,
+      "english": "to suggest",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut vorschlagen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-232",
+      "word": "zustimmen",
+      "article": null,
+      "english": "to agree",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort zustimmen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-233",
+      "word": "ablehnen",
+      "article": null,
+      "english": "to reject",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar ablehnen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-234",
+      "word": "akzeptieren",
+      "article": null,
+      "english": "to accept",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu akzeptieren.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-235",
+      "word": "beantragen",
+      "article": null,
+      "english": "to apply for",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut beantragen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-236",
+      "word": "genehmigen",
+      "article": null,
+      "english": "to approve",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort genehmigen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-237",
+      "word": "ableiten",
+      "article": null,
+      "english": "to derive",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar ableiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-238",
+      "word": "durchführen",
+      "article": null,
+      "english": "to carry out",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu durchführen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-239",
+      "word": "umsetzen",
+      "article": null,
+      "english": "to implement",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut umsetzen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-240",
+      "word": "vorbereiten",
+      "article": null,
+      "english": "to prepare",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort vorbereiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-241",
+      "word": "planen",
+      "article": null,
+      "english": "to plan",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar planen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-242",
+      "word": "organisieren",
+      "article": null,
+      "english": "to organize",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu organisieren.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-243",
+      "word": "koordinieren",
+      "article": null,
+      "english": "to coordinate",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut koordinieren.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-244",
+      "word": "mitarbeiten",
+      "article": null,
+      "english": "to collaborate",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort mitarbeiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-245",
+      "word": "unterstützen",
+      "article": null,
+      "english": "to support",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar unterstützen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-246",
+      "word": "betreuen",
+      "article": null,
+      "english": "to supervise",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu betreuen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-247",
+      "word": "teilnehmen",
+      "article": null,
+      "english": "to participate",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut teilnehmen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-248",
+      "word": "beitragen",
+      "article": null,
+      "english": "to contribute",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort beitragen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-249",
+      "word": "kommunizieren",
+      "article": null,
+      "english": "to communicate",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar kommunizieren.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-250",
+      "word": "mitteilen",
+      "article": null,
+      "english": "to inform",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu mitteilen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-251",
+      "word": "informieren",
+      "article": null,
+      "english": "to inform",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut informieren.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-252",
+      "word": "erklären",
+      "article": null,
+      "english": "to explain",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort erklären.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-253",
+      "word": "berichten",
+      "article": null,
+      "english": "to report",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar berichten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-254",
+      "word": "erzählen",
+      "article": null,
+      "english": "to tell",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu erzählen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-255",
+      "word": "darstellen",
+      "article": null,
+      "english": "to present",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut darstellen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-256",
+      "word": "vorstellen",
+      "article": null,
+      "english": "to present",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort vorstellen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-257",
+      "word": "reagieren",
+      "article": null,
+      "english": "to react",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar reagieren.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-258",
+      "word": "handeln",
+      "article": null,
+      "english": "to act",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu handeln.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-259",
+      "word": "verhalten",
+      "article": null,
+      "english": "to behave",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut verhalten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-260",
+      "word": "funktionieren",
+      "article": null,
+      "english": "to function",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort funktionieren.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-261",
+      "word": "scheitern",
+      "article": null,
+      "english": "to fail",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar scheitern.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-262",
+      "word": "gelingen",
+      "article": null,
+      "english": "to succeed",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu gelingen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-263",
+      "word": "erreichen",
+      "article": null,
+      "english": "to achieve",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut erreichen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-264",
+      "word": "abschließen",
+      "article": null,
+      "english": "to complete",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort abschließen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-265",
+      "word": "beginnen",
+      "article": null,
+      "english": "to begin",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar beginnen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-266",
+      "word": "fortsetzen",
+      "article": null,
+      "english": "to continue",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu fortsetzen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-267",
+      "word": "unterbrechen",
+      "article": null,
+      "english": "to interrupt",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut unterbrechen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-268",
+      "word": "verschieben",
+      "article": null,
+      "english": "to postpone",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort verschieben.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-269",
+      "word": "beschleunigen",
+      "article": null,
+      "english": "to accelerate",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar beschleunigen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-270",
+      "word": "verzögern",
+      "article": null,
+      "english": "to delay",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu verzögern.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-271",
+      "word": "einhalten",
+      "article": null,
+      "english": "to comply",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut einhalten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-272",
+      "word": "überschreiten",
+      "article": null,
+      "english": "to exceed",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort überschreiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-273",
+      "word": "erfüllen",
+      "article": null,
+      "english": "to fulfill",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar erfüllen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-274",
+      "word": "verpflichten",
+      "article": null,
+      "english": "to oblige",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu verpflichten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-275",
+      "word": "erlauben",
+      "article": null,
+      "english": "to allow",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut erlauben.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-276",
+      "word": "verbieten",
+      "article": null,
+      "english": "to forbid",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort verbieten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-277",
+      "word": "erwarten",
+      "article": null,
+      "english": "to expect",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar erwarten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-278",
+      "word": "hoffen",
+      "article": null,
+      "english": "to hope",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu hoffen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-279",
+      "word": "befürchten",
+      "article": null,
+      "english": "to fear",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut befürchten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-280",
+      "word": "vertrauen",
+      "article": null,
+      "english": "to trust",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort vertrauen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-281",
+      "word": "zweifeln",
+      "article": null,
+      "english": "to doubt",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar zweifeln.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-282",
+      "word": "überzeugen",
+      "article": null,
+      "english": "to convince",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu überzeugen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-283",
+      "word": "beeinflussen",
+      "article": null,
+      "english": "to influence",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut beeinflussen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-284",
+      "word": "motivieren",
+      "article": null,
+      "english": "to motivate",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort motivieren.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-285",
+      "word": "fordern",
+      "article": null,
+      "english": "to demand",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar fordern.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-286",
+      "word": "fördern",
+      "article": null,
+      "english": "to promote",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu fördern.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-287",
+      "word": "ausbilden",
+      "article": null,
+      "english": "to train",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut ausbilden.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-288",
+      "word": "weiterbilden",
+      "article": null,
+      "english": "to further train",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort weiterbilden.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-289",
+      "word": "lernen",
+      "article": null,
+      "english": "to learn",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar lernen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-290",
+      "word": "studieren",
+      "article": null,
+      "english": "to study",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu studieren.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-291",
+      "word": "prüfen",
+      "article": null,
+      "english": "to examine",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut prüfen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-292",
+      "word": "testen",
+      "article": null,
+      "english": "to test",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort testen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-293",
+      "word": "messen",
+      "article": null,
+      "english": "to measure",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar messen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-294",
+      "word": "berechnen",
+      "article": null,
+      "english": "to calculate",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu berechnen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-295",
+      "word": "schätzen",
+      "article": null,
+      "english": "to estimate",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut schätzen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-296",
+      "word": "nutzen",
+      "article": null,
+      "english": "to use",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort nutzen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-297",
+      "word": "verwenden",
+      "article": null,
+      "english": "to use",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar verwenden.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-298",
+      "word": "anwenden",
+      "article": null,
+      "english": "to apply",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu anwenden.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-299",
+      "word": "bedienen",
+      "article": null,
+      "english": "to operate",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut bedienen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-300",
+      "word": "installieren",
+      "article": null,
+      "english": "to install",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort installieren.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-301",
+      "word": "aktualisieren",
+      "article": null,
+      "english": "to update",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar aktualisieren.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-302",
+      "word": "speichern",
+      "article": null,
+      "english": "to save",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu speichern.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-303",
+      "word": "löschen",
+      "article": null,
+      "english": "to delete",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut löschen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-304",
+      "word": "teilen",
+      "article": null,
+      "english": "to share",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort teilen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-305",
+      "word": "senden",
+      "article": null,
+      "english": "to send",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar senden.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-306",
+      "word": "empfangen",
+      "article": null,
+      "english": "to receive",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu empfangen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-307",
+      "word": "verbinden",
+      "article": null,
+      "english": "to connect",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut verbinden.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-308",
+      "word": "trennen",
+      "article": null,
+      "english": "to disconnect",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort trennen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-309",
+      "word": "laden",
+      "article": null,
+      "english": "to load",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar laden.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-310",
+      "word": "hochladen",
+      "article": null,
+      "english": "to upload",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu hochladen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-311",
+      "word": "herunterladen",
+      "article": null,
+      "english": "to download",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut herunterladen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-312",
+      "word": "suchen",
+      "article": null,
+      "english": "to search",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort suchen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-313",
+      "word": "finden",
+      "article": null,
+      "english": "to find",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar finden.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-314",
+      "word": "verlieren",
+      "article": null,
+      "english": "to lose",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu verlieren.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-315",
+      "word": "gewinnen",
+      "article": null,
+      "english": "to win",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut gewinnen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-316",
+      "word": "bezahlen",
+      "article": null,
+      "english": "to pay",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort bezahlen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-317",
+      "word": "kosten",
+      "article": null,
+      "english": "to cost",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar kosten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-318",
+      "word": "sparen",
+      "article": null,
+      "english": "to save money",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu sparen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-319",
+      "word": "investieren",
+      "article": null,
+      "english": "to invest",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut investieren.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-320",
+      "word": "verkaufen",
+      "article": null,
+      "english": "to sell",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort verkaufen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-321",
+      "word": "kaufen",
+      "article": null,
+      "english": "to buy",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar kaufen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-322",
+      "word": "bestellen",
+      "article": null,
+      "english": "to order",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu bestellen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-323",
+      "word": "liefern",
+      "article": null,
+      "english": "to deliver",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut liefern.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-324",
+      "word": "produzieren",
+      "article": null,
+      "english": "to produce",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort produzieren.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-325",
+      "word": "konsumieren",
+      "article": null,
+      "english": "to consume",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar konsumieren.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-326",
+      "word": "recyceln",
+      "article": null,
+      "english": "to recycle",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu recyceln.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-327",
+      "word": "entsorgen",
+      "article": null,
+      "english": "to dispose",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut entsorgen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-328",
+      "word": "reisen",
+      "article": null,
+      "english": "to travel",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort reisen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-329",
+      "word": "pendeln",
+      "article": null,
+      "english": "to commute",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar pendeln.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-330",
+      "word": "ankommen",
+      "article": null,
+      "english": "to arrive",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu ankommen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-331",
+      "word": "abfahren",
+      "article": null,
+      "english": "to depart",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut abfahren.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-332",
+      "word": "umsteigen",
+      "article": null,
+      "english": "to transfer",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort umsteigen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-333",
+      "word": "reservieren",
+      "article": null,
+      "english": "to reserve",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar reservieren.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-334",
+      "word": "kündigen",
+      "article": null,
+      "english": "to cancel",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu kündigen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-335",
+      "word": "bestätigen",
+      "article": null,
+      "english": "to validate",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut bestätigen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-336",
+      "word": "entspannen",
+      "article": null,
+      "english": "to relax",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort entspannen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-337",
+      "word": "sich erholen",
+      "article": null,
+      "english": "to recover",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar sich erholen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-338",
+      "word": "sich beschweren",
+      "article": null,
+      "english": "to complain",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu sich beschweren.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-339",
+      "word": "sich bedanken",
+      "article": null,
+      "english": "to thank",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut sich bedanken.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-340",
+      "word": "sich entschuldigen",
+      "article": null,
+      "english": "to apologize",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort sich entschuldigen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-341",
+      "word": "verhandeln",
+      "article": null,
+      "english": "to negotiate",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar verhandeln.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-342",
+      "word": "vereinbaren",
+      "article": null,
+      "english": "to agree",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu vereinbaren.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-343",
+      "word": "lösen",
+      "article": null,
+      "english": "to solve",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut lösen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-344",
+      "word": "klären",
+      "article": null,
+      "english": "to clarify",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort klären.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-345",
+      "word": "bewältigen",
+      "article": null,
+      "english": "to cope",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar bewältigen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-346",
+      "word": "übernehmen",
+      "article": null,
+      "english": "to take over",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu übernehmen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-347",
+      "word": "abgeben",
+      "article": null,
+      "english": "to hand over",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut abgeben.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-348",
+      "word": "hinweisen",
+      "article": null,
+      "english": "to point out",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort hinweisen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-349",
+      "word": "bemerken",
+      "article": null,
+      "english": "to notice",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar bemerken.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-350",
+      "word": "beobachten",
+      "article": null,
+      "english": "to observe",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu beobachten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-351",
+      "word": "erforschen",
+      "article": null,
+      "english": "to research",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut erforschen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-352",
+      "word": "entdecken",
+      "article": null,
+      "english": "to discover",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort entdecken.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-353",
+      "word": "beweisen",
+      "article": null,
+      "english": "to demonstrate",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar beweisen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-354",
+      "word": "deuten",
+      "article": null,
+      "english": "to interpret",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu deuten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-355",
+      "word": "einführen",
+      "article": null,
+      "english": "to introduce",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut einführen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-356",
+      "word": "abschaffen",
+      "article": null,
+      "english": "to abolish",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort abschaffen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-357",
+      "word": "regeln",
+      "article": null,
+      "english": "to regulate",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar regeln.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-358",
+      "word": "kontrollieren",
+      "article": null,
+      "english": "to control",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu kontrollieren.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-359",
+      "word": "überwachen",
+      "article": null,
+      "english": "to monitor",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut überwachen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-360",
+      "word": "dokumentieren",
+      "article": null,
+      "english": "to document",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort dokumentieren.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-361",
+      "word": "protokollieren",
+      "article": null,
+      "english": "to log",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar protokollieren.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-362",
+      "word": "priorisieren",
+      "article": null,
+      "english": "to prioritize",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu priorisieren.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-363",
+      "word": "fokussieren",
+      "article": null,
+      "english": "to focus",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut fokussieren.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-364",
+      "word": "entscheiden",
+      "article": null,
+      "english": "to determine",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort entscheiden.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-365",
+      "word": "berücksichtigen",
+      "article": null,
+      "english": "to consider",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar berücksichtigen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-366",
+      "word": "beachten",
+      "article": null,
+      "english": "to pay attention to",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu beachten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-367",
+      "word": "ignorieren",
+      "article": null,
+      "english": "to ignore",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut ignorieren.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-368",
+      "word": "anfordern",
+      "article": null,
+      "english": "to request",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Wir müssen das Problem sofort anfordern.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-369",
+      "word": "bereitstellen",
+      "article": null,
+      "english": "to provide",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Im Meeting sollen wir die Ergebnisse klar bereitstellen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-370",
+      "word": "verwalten",
+      "article": null,
+      "english": "to manage",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Sie versucht, die Aufgabe alleine zu verwalten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-371",
+      "word": "leiten",
+      "article": null,
+      "english": "to lead",
+      "type": "verb",
+      "usage": "In der Gesellschaft gilt: Das Team kann die Situation gut leiten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-372",
+      "word": "zuverlässig",
+      "article": null,
+      "english": "reliable",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Die aktuelle Lage ist ziemlich zuverlässig.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-373",
+      "word": "effektiv",
+      "article": null,
+      "english": "effective",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Seine Erklärung war besonders effektiv.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-374",
+      "word": "effizient",
+      "article": null,
+      "english": "efficient",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Für die Prüfung ist dieses Thema effizient.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-375",
+      "word": "nachhaltig",
+      "article": null,
+      "english": "sustainable",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Der Vorschlag klingt sehr nachhaltig.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-376",
+      "word": "wichtig",
+      "article": null,
+      "english": "important",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Die aktuelle Lage ist ziemlich wichtig.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-377",
+      "word": "wesentlich",
+      "article": null,
+      "english": "essential",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Seine Erklärung war besonders wesentlich.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-378",
+      "word": "relevant",
+      "article": null,
+      "english": "relevant",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Für die Prüfung ist dieses Thema relevant.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-379",
+      "word": "notwendig",
+      "article": null,
+      "english": "necessary",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Der Vorschlag klingt sehr notwendig.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-380",
+      "word": "möglich",
+      "article": null,
+      "english": "possible",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Die aktuelle Lage ist ziemlich möglich.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-381",
+      "word": "unmöglich",
+      "article": null,
+      "english": "impossible",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Seine Erklärung war besonders unmöglich.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-382",
+      "word": "typisch",
+      "article": null,
+      "english": "typical",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Für die Prüfung ist dieses Thema typisch.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-383",
+      "word": "ungewöhnlich",
+      "article": null,
+      "english": "unusual",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Der Vorschlag klingt sehr ungewöhnlich.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-384",
+      "word": "deutlich",
+      "article": null,
+      "english": "clear",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Die aktuelle Lage ist ziemlich deutlich.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-385",
+      "word": "unklar",
+      "article": null,
+      "english": "unclear",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Seine Erklärung war besonders unklar.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-386",
+      "word": "kompliziert",
+      "article": null,
+      "english": "complicated",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Für die Prüfung ist dieses Thema kompliziert.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-387",
+      "word": "einfach",
+      "article": null,
+      "english": "simple",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Der Vorschlag klingt sehr einfach.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-388",
+      "word": "präzise",
+      "article": null,
+      "english": "precise",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Die aktuelle Lage ist ziemlich präzise.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-389",
+      "word": "genau",
+      "article": null,
+      "english": "accurate",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Seine Erklärung war besonders genau.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-390",
+      "word": "gründlich",
+      "article": null,
+      "english": "thorough",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Für die Prüfung ist dieses Thema gründlich.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-391",
+      "word": "oberflächlich",
+      "article": null,
+      "english": "superficial",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Der Vorschlag klingt sehr oberflächlich.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-392",
+      "word": "flexibel",
+      "article": null,
+      "english": "flexible",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Die aktuelle Lage ist ziemlich flexibel.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-393",
+      "word": "starr",
+      "article": null,
+      "english": "rigid",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Seine Erklärung war besonders starr.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-394",
+      "word": "stabil",
+      "article": null,
+      "english": "stable",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Für die Prüfung ist dieses Thema stabil.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-395",
+      "word": "kritisch",
+      "article": null,
+      "english": "critical",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Der Vorschlag klingt sehr kritisch.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-396",
+      "word": "positiv",
+      "article": null,
+      "english": "positive",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Die aktuelle Lage ist ziemlich positiv.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-397",
+      "word": "negativ",
+      "article": null,
+      "english": "negative",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Seine Erklärung war besonders negativ.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-398",
+      "word": "neutral",
+      "article": null,
+      "english": "neutral",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Für die Prüfung ist dieses Thema neutral.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-399",
+      "word": "objektiv",
+      "article": null,
+      "english": "objective",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Der Vorschlag klingt sehr objektiv.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-400",
+      "word": "subjektiv",
+      "article": null,
+      "english": "subjective",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Die aktuelle Lage ist ziemlich subjektiv.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-401",
+      "word": "fair",
+      "article": null,
+      "english": "fair",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Seine Erklärung war besonders fair.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-402",
+      "word": "gerecht",
+      "article": null,
+      "english": "just",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Für die Prüfung ist dieses Thema gerecht.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-403",
+      "word": "ungerecht",
+      "article": null,
+      "english": "unfair",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Der Vorschlag klingt sehr ungerecht.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-404",
+      "word": "freundlich",
+      "article": null,
+      "english": "friendly",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Die aktuelle Lage ist ziemlich freundlich.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-405",
+      "word": "höflich",
+      "article": null,
+      "english": "polite",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Seine Erklärung war besonders höflich.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-406",
+      "word": "direkt",
+      "article": null,
+      "english": "direct",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Für die Prüfung ist dieses Thema direkt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-407",
+      "word": "offen",
+      "article": null,
+      "english": "open",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Der Vorschlag klingt sehr offen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-408",
+      "word": "ehrlich",
+      "article": null,
+      "english": "honest",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Die aktuelle Lage ist ziemlich ehrlich.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-409",
+      "word": "realistisch",
+      "article": null,
+      "english": "realistic",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Seine Erklärung war besonders realistisch.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-410",
+      "word": "praktisch",
+      "article": null,
+      "english": "practical",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Für die Prüfung ist dieses Thema praktisch.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-411",
+      "word": "theoretisch",
+      "article": null,
+      "english": "theoretical",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Der Vorschlag klingt sehr theoretisch.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-412",
+      "word": "technisch",
+      "article": null,
+      "english": "technical",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Die aktuelle Lage ist ziemlich technisch.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-413",
+      "word": "digital",
+      "article": null,
+      "english": "digital",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Seine Erklärung war besonders digital.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-414",
+      "word": "analog",
+      "article": null,
+      "english": "analog",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Für die Prüfung ist dieses Thema analog.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-415",
+      "word": "international",
+      "article": null,
+      "english": "international",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Der Vorschlag klingt sehr international.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-416",
+      "word": "regional",
+      "article": null,
+      "english": "regional",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Die aktuelle Lage ist ziemlich regional.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-417",
+      "word": "lokal",
+      "article": null,
+      "english": "local",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Seine Erklärung war besonders lokal.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-418",
+      "word": "global",
+      "article": null,
+      "english": "global",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Für die Prüfung ist dieses Thema global.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-419",
+      "word": "aktuell",
+      "article": null,
+      "english": "current",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Der Vorschlag klingt sehr aktuell.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-420",
+      "word": "zukünftig",
+      "article": null,
+      "english": "future",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Die aktuelle Lage ist ziemlich zukünftig.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-421",
+      "word": "langfristig",
+      "article": null,
+      "english": "long-term",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Seine Erklärung war besonders langfristig.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-422",
+      "word": "kurzfristig",
+      "article": null,
+      "english": "short-term",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Für die Prüfung ist dieses Thema kurzfristig.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-423",
+      "word": "pünktlich",
+      "article": null,
+      "english": "punctual",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Der Vorschlag klingt sehr pünktlich.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-424",
+      "word": "verspätet",
+      "article": null,
+      "english": "delayed",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Die aktuelle Lage ist ziemlich verspätet.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-425",
+      "word": "sicher",
+      "article": null,
+      "english": "safe",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Seine Erklärung war besonders sicher.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-426",
+      "word": "gefährlich",
+      "article": null,
+      "english": "dangerous",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Für die Prüfung ist dieses Thema gefährlich.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-427",
+      "word": "gesund",
+      "article": null,
+      "english": "healthy",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Der Vorschlag klingt sehr gesund.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-428",
+      "word": "krank",
+      "article": null,
+      "english": "sick",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Die aktuelle Lage ist ziemlich krank.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-429",
+      "word": "belastend",
+      "article": null,
+      "english": "stressful",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Seine Erklärung war besonders belastend.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-430",
+      "word": "entspannend",
+      "article": null,
+      "english": "relaxing",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Für die Prüfung ist dieses Thema entspannend.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-431",
+      "word": "zufrieden",
+      "article": null,
+      "english": "satisfied",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Der Vorschlag klingt sehr zufrieden.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-432",
+      "word": "unzufrieden",
+      "article": null,
+      "english": "dissatisfied",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Die aktuelle Lage ist ziemlich unzufrieden.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-433",
+      "word": "motiviert",
+      "article": null,
+      "english": "motivated",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Seine Erklärung war besonders motiviert.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-434",
+      "word": "engagiert",
+      "article": null,
+      "english": "engaged",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Für die Prüfung ist dieses Thema engagiert.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-435",
+      "word": "selbstständig",
+      "article": null,
+      "english": "independent",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Der Vorschlag klingt sehr selbstständig.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-436",
+      "word": "verantwortlich",
+      "article": null,
+      "english": "responsible",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Die aktuelle Lage ist ziemlich verantwortlich.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-437",
+      "word": "erfolgreich",
+      "article": null,
+      "english": "successful",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Seine Erklärung war besonders erfolgreich.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-438",
+      "word": "erfolglos",
+      "article": null,
+      "english": "unsuccessful",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Für die Prüfung ist dieses Thema erfolglos.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-439",
+      "word": "kreativ",
+      "article": null,
+      "english": "creative",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Der Vorschlag klingt sehr kreativ.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-440",
+      "word": "innovativ",
+      "article": null,
+      "english": "innovative",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Die aktuelle Lage ist ziemlich innovativ.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-441",
+      "word": "traditionell",
+      "article": null,
+      "english": "traditional",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Seine Erklärung war besonders traditionell.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-442",
+      "word": "modern",
+      "article": null,
+      "english": "modern",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Für die Prüfung ist dieses Thema modern.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-443",
+      "word": "bekannt",
+      "article": null,
+      "english": "well-known",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Der Vorschlag klingt sehr bekannt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-444",
+      "word": "unbekannt",
+      "article": null,
+      "english": "unknown",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Die aktuelle Lage ist ziemlich unbekannt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-445",
+      "word": "üblich",
+      "article": null,
+      "english": "common",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Seine Erklärung war besonders üblich.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-446",
+      "word": "selten",
+      "article": null,
+      "english": "rare",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Für die Prüfung ist dieses Thema selten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-447",
+      "word": "sinnvoll",
+      "article": null,
+      "english": "meaningful",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Der Vorschlag klingt sehr sinnvoll.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-448",
+      "word": "nützlich",
+      "article": null,
+      "english": "useful",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Die aktuelle Lage ist ziemlich nützlich.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-449",
+      "word": "überflüssig",
+      "article": null,
+      "english": "unnecessary",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Seine Erklärung war besonders überflüssig.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-450",
+      "word": "verfügbar",
+      "article": null,
+      "english": "available",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Für die Prüfung ist dieses Thema verfügbar.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-451",
+      "word": "begrenzt",
+      "article": null,
+      "english": "limited",
+      "type": "adjective",
+      "usage": "In der Gesellschaft gilt: Der Vorschlag klingt sehr begrenzt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-452",
+      "word": "meiner Meinung nach",
+      "article": null,
+      "english": "in my opinion",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: meiner Meinung nach, entscheiden wir uns für Plan B.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-453",
+      "word": "im Vergleich zu",
+      "article": null,
+      "english": "in comparison to",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: Im Alltag hilft es, im Vergleich zu.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-454",
+      "word": "auf jeden Fall",
+      "article": null,
+      "english": "in any case",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: Im Bericht steht klar, dass auf jeden Fall.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-455",
+      "word": "unter anderem",
+      "article": null,
+      "english": "among other things",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: Wir merken schnell, dass unter anderem.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-456",
+      "word": "zum Beispiel",
+      "article": null,
+      "english": "for example",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: zum Beispiel, entscheiden wir uns für Plan B.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-457",
+      "word": "im Grunde genommen",
+      "article": null,
+      "english": "basically",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: Im Alltag hilft es, im Grunde genommen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-458",
+      "word": "in Bezug auf",
+      "article": null,
+      "english": "with regard to",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: Im Bericht steht klar, dass in Bezug auf.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-459",
+      "word": "im Laufe der Zeit",
+      "article": null,
+      "english": "over time",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: Wir merken schnell, dass im Laufe der Zeit.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-460",
+      "word": "auf der einen Seite",
+      "article": null,
+      "english": "on the one hand",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: auf der einen Seite, entscheiden wir uns für Plan B.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-461",
+      "word": "auf der anderen Seite",
+      "article": null,
+      "english": "on the other hand",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: Im Alltag hilft es, auf der anderen Seite.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-462",
+      "word": "es kommt darauf an",
+      "article": null,
+      "english": "it depends",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: Im Bericht steht klar, dass es kommt darauf an.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-463",
+      "word": "ich bin der Ansicht, dass",
+      "article": null,
+      "english": "I am of the opinion that",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: Wir merken schnell, dass ich bin der Ansicht, dass.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-464",
+      "word": "zusammenfassend kann man sagen",
+      "article": null,
+      "english": "in summary one can say",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: zusammenfassend kann man sagen, entscheiden wir uns für Plan B.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-465",
+      "word": "darüber hinaus",
+      "article": null,
+      "english": "in addition",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: Im Alltag hilft es, darüber hinaus.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-466",
+      "word": "dennoch",
+      "article": null,
+      "english": "nevertheless",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: Im Bericht steht klar, dass dennoch.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-467",
+      "word": "allerdings",
+      "article": null,
+      "english": "however",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: Wir merken schnell, dass allerdings.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-468",
+      "word": "folglich",
+      "article": null,
+      "english": "consequently",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: folglich, entscheiden wir uns für Plan B.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-469",
+      "word": "infolgedessen",
+      "article": null,
+      "english": "as a result",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: Im Alltag hilft es, infolgedessen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-470",
+      "word": "weder noch",
+      "article": null,
+      "english": "neither nor",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: Im Bericht steht klar, dass weder noch.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-471",
+      "word": "sowohl als auch",
+      "article": null,
+      "english": "both and",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: Wir merken schnell, dass sowohl als auch.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-472",
+      "word": "nicht nur sondern auch",
+      "article": null,
+      "english": "not only but also",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: nicht nur sondern auch, entscheiden wir uns für Plan B.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-473",
+      "word": "im Voraus",
+      "article": null,
+      "english": "in advance",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: Im Alltag hilft es, im Voraus.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-474",
+      "word": "im Nachhinein",
+      "article": null,
+      "english": "in retrospect",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: Im Bericht steht klar, dass im Nachhinein.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-475",
+      "word": "ohne Zweifel",
+      "article": null,
+      "english": "without doubt",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: Wir merken schnell, dass ohne Zweifel.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-476",
+      "word": "mit großer Wahrscheinlichkeit",
+      "article": null,
+      "english": "with high probability",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: mit großer Wahrscheinlichkeit, entscheiden wir uns für Plan B.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-477",
+      "word": "bei Bedarf",
+      "article": null,
+      "english": "if needed",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: Im Alltag hilft es, bei Bedarf.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-478",
+      "word": "im Alltag",
+      "article": null,
+      "english": "in everyday life",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: Im Bericht steht klar, dass im Alltag.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-479",
+      "word": "im Berufsleben",
+      "article": null,
+      "english": "in professional life",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: Wir merken schnell, dass im Berufsleben.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-480",
+      "word": "unter Druck",
+      "article": null,
+      "english": "under pressure",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: unter Druck, entscheiden wir uns für Plan B.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-481",
+      "word": "in erster Linie",
+      "article": null,
+      "english": "primarily",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: Im Alltag hilft es, in erster Linie.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-482",
+      "word": "an erster Stelle",
+      "article": null,
+      "english": "in first place",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: Im Bericht steht klar, dass an erster Stelle.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-483",
+      "word": "auf lange Sicht",
+      "article": null,
+      "english": "in the long run",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: Wir merken schnell, dass auf lange Sicht.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-484",
+      "word": "kurz gesagt",
+      "article": null,
+      "english": "in short",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: kurz gesagt, entscheiden wir uns für Plan B.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-485",
+      "word": "mit anderen Worten",
+      "article": null,
+      "english": "in other words",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: Im Alltag hilft es, mit anderen Worten.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-486",
+      "word": "im Gegenteil",
+      "article": null,
+      "english": "on the contrary",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: Im Bericht steht klar, dass im Gegenteil.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-487",
+      "word": "im Unterschied dazu",
+      "article": null,
+      "english": "in contrast to that",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: Wir merken schnell, dass im Unterschied dazu.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-488",
+      "word": "im Idealfall",
+      "article": null,
+      "english": "ideally",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: im Idealfall, entscheiden wir uns für Plan B.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-489",
+      "word": "im schlimmsten Fall",
+      "article": null,
+      "english": "in the worst case",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: Im Alltag hilft es, im schlimmsten Fall.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-490",
+      "word": "im besten Fall",
+      "article": null,
+      "english": "in the best case",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: Im Bericht steht klar, dass im besten Fall.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-491",
+      "word": "ab und zu",
+      "article": null,
+      "english": "from time to time",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: Wir merken schnell, dass ab und zu.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-492",
+      "word": "von Anfang an",
+      "article": null,
+      "english": "from the beginning",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: von Anfang an, entscheiden wir uns für Plan B.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-493",
+      "word": "nach und nach",
+      "article": null,
+      "english": "gradually",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: Im Alltag hilft es, nach und nach.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-494",
+      "word": "Schritt für Schritt",
+      "article": null,
+      "english": "step by step",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: Im Bericht steht klar, dass Schritt für Schritt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-495",
+      "word": "aus diesem Grund",
+      "article": null,
+      "english": "for this reason",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: Wir merken schnell, dass aus diesem Grund.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-496",
+      "word": "aus meiner Sicht",
+      "article": null,
+      "english": "from my perspective",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: aus meiner Sicht, entscheiden wir uns für Plan B.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-497",
+      "word": "wie bereits erwähnt",
+      "article": null,
+      "english": "as already mentioned",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: Im Alltag hilft es, wie bereits erwähnt.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-498",
+      "word": "zur Verfügung stehen",
+      "article": null,
+      "english": "to be available",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: Im Bericht steht klar, dass zur Verfügung stehen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-499",
+      "word": "eine Rolle spielen",
+      "article": null,
+      "english": "to play a role",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: Wir merken schnell, dass eine Rolle spielen.",
+      "chapterId": "society-culture"
+    },
+    {
+      "id": "society-culture-500",
+      "word": "in Frage kommen",
+      "article": null,
+      "english": "to be considered",
+      "type": "phrase",
+      "usage": "In der Gesellschaft gilt: in Frage kommen, entscheiden wir uns für Plan B.",
+      "chapterId": "society-culture"
+    }
+  ]
+}

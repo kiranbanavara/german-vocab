@@ -1,0 +1,36 @@
+{
+  "id": "health-fitness",
+  "title": "Health & Fitness",
+  "description": "Body, healthcare, healthy routines, and fitness communication.",
+  "cards": [
+    {
+      "id": "health-1",
+      "word": "Gesundheit",
+      "article": "die",
+      "english": "health",
+      "type": "noun",
+      "usage": "Die Gesundheit spielt im Alltag eine zentrale Rolle."
+    },
+    {
+      "id": "health-2",
+      "word": "behandeln",
+      "english": "to treat",
+      "type": "verb",
+      "usage": "Der Arzt muss die Verletzung sofort behandeln."
+    },
+    {
+      "id": "health-3",
+      "word": "ausgewogen",
+      "english": "balanced",
+      "type": "adjective",
+      "usage": "Eine ausgewogene Ernährung ist langfristig wichtig."
+    },
+    {
+      "id": "health-4",
+      "word": "im Notfall",
+      "english": "in an emergency",
+      "type": "phrase",
+      "usage": "Im Notfall sollte man ruhig bleiben."
+    }
+  ]
+}
