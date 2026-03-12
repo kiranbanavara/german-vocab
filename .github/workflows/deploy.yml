@@ -80,8 +80,11 @@ jobs:
     runs-on: ubuntu-latest
     needs: package-site
     if: |
-      github.ref == 'refs/heads/main' ||
-      (github.event_name == 'workflow_dispatch' && github.event.inputs.target == 'production')
+      (!github.event.repository.private) &&
+      (
+        github.ref == 'refs/heads/main' ||
+        (github.event_name == 'workflow_dispatch' && github.event.inputs.target == 'production')
+      )
     environment:
       name: production
       url: ${{ steps.deployment.outputs.page_url }}
@@ -89,3 +92,18 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+  deploy-production-private:
+    runs-on: ubuntu-latest
+    needs: package-site
+    if: |
+      github.event.repository.private &&
+      (
+        github.ref == 'refs/heads/main' ||
+        (github.event_name == 'workflow_dispatch' && github.event.inputs.target == 'production')
+      )
+    environment:
+      name: production
+    steps:
+      - name: Production deployment note for private repos
+        run: echo "Repository is private on current plan; GitHub Pages deployment is unavailable. Use external hosting or make repo public."
