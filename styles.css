@@ -1,0 +1,343 @@
+:root {
+  --bg-0: #0e1318;
+  --bg-1: #121a22;
+  --bg-2: #19232d;
+  --panel: #1c2732;
+  --panel-soft: #22303d;
+  --card: #f2f4f5;
+  --ink: #e2e8ee;
+  --ink-dim: #95a7b8;
+  --ink-strong: #111a23;
+  --line: #324253;
+  --line-bright: #5b7389;
+  --accent: #f2a900;
+  --accent-soft: #ffbf3c;
+  --ok: #2ebf7f;
+  --danger: #d86666;
+  --shadow: rgba(0, 0, 0, 0.45);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+  color: var(--ink);
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px) 0 0 / 22px 22px,
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px) 0 0 / 22px 22px,
+    radial-gradient(circle at 18% 12%, #263442 0%, transparent 38%),
+    radial-gradient(circle at 78% 16%, #1f2b37 0%, transparent 35%),
+    linear-gradient(150deg, var(--bg-2) 0%, var(--bg-1) 42%, var(--bg-0) 100%);
+  min-height: 100vh;
+}
+
+.app {
+  width: min(1040px, 94vw);
+  margin: 1.2rem auto 2.2rem;
+}
+
+.topbar {
+  border-left: 6px solid var(--accent);
+  padding-left: 0.9rem;
+  margin-bottom: 0.6rem;
+}
+
+.topbar h1 {
+  margin: 0;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  font-weight: 800;
+}
+
+.topbar p {
+  margin: 0.25rem 0 0;
+  color: var(--ink-dim);
+}
+
+.panel {
+  background: linear-gradient(180deg, var(--panel-soft), var(--panel));
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 0.9rem;
+  margin: 0.65rem 0;
+  box-shadow: 0 8px 20px var(--shadow);
+}
+
+.nav-panel {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.9rem;
+  flex-wrap: wrap;
+}
+
+.tabs,
+.quick-actions,
+.controls,
+.chapter-row,
+.upload-row,
+.quiz-actions,
+.study-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  align-items: center;
+}
+
+.tab-btn,
+button {
+  border: 1px solid var(--line-bright);
+  border-radius: 4px;
+  padding: 0.52rem 0.86rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  background: linear-gradient(180deg, #2a3a49, #202c38);
+  color: var(--ink);
+  cursor: pointer;
+  transition: transform 0.1s ease, border-color 0.15s ease, background 0.2s ease;
+}
+
+.tab-btn.active,
+button:hover:enabled {
+  border-color: var(--accent);
+  background: linear-gradient(180deg, #3a3420, #2a2618);
+  color: #ffe5b0;
+}
+
+button:active:enabled {
+  transform: translateY(1px);
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+#knownBtn {
+  border-color: #59a5ff;
+  color: #cde5ff;
+}
+
+.pill {
+  background: #111821;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.28rem 0.68rem;
+  font-weight: 700;
+  color: #c0cfdd;
+}
+
+input[type="file"] {
+  background: #111821;
+  color: var(--ink-dim);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 0.42rem 0.5rem;
+}
+
+label,
+.chapter-row > span {
+  font-weight: 700;
+  color: #cdd8e3;
+}
+
+.status {
+  margin: 0.7rem 0;
+  font-weight: 700;
+  color: #d5e1ec;
+}
+
+.chapter-picker h2,
+.admin-panel h2,
+.quiz-stage h2 {
+  margin-top: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.study-stats {
+  gap: 0.42rem;
+}
+
+.stage-wrap {
+  min-height: 420px;
+}
+
+.flashcard {
+  width: min(760px, 96vw);
+  min-height: 340px;
+  border-radius: 6px;
+  cursor: pointer;
+  outline: none;
+  perspective: 1000px;
+}
+
+.flashcard-inner {
+  width: 100%;
+  min-height: 340px;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.4s ease;
+}
+
+.flashcard.is-flipped .flashcard-inner {
+  transform: rotateY(180deg);
+}
+
+.card-face {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, #f7f9fa, #eceff1);
+  color: var(--ink-strong);
+  border-radius: 6px;
+  border: 1px solid #c7d0d8;
+  box-shadow: 0 16px 30px var(--shadow);
+  padding: 1.15rem 1.25rem;
+  backface-visibility: hidden;
+}
+
+.card-front,
+.card-back {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.card-back {
+  transform: rotateY(180deg);
+  gap: 0.58rem;
+}
+
+.label {
+  text-transform: uppercase;
+  font-size: 0.74rem;
+  letter-spacing: 0.09em;
+  color: #5b6874;
+  margin-bottom: 0.4rem;
+  font-weight: 700;
+}
+
+#frontWord {
+  margin: 0;
+  font-size: clamp(1.9rem, 4.5vw, 3rem);
+  text-transform: lowercase;
+}
+
+#frontMeta {
+  font-size: 1rem;
+  color: #33414f;
+}
+
+.quiz-stage,
+.admin-panel,
+.chapter-picker {
+  width: min(820px, 96vw);
+  background: linear-gradient(180deg, var(--panel-soft), var(--panel));
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 1rem;
+  box-shadow: 0 12px 24px var(--shadow);
+}
+
+.chapter-list {
+  display: grid;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+.chapter-item {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.45rem 0.55rem;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: #121a23;
+}
+
+.chapter-item input[type="radio"] {
+  accent-color: var(--accent);
+}
+
+.quiz-picker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.quiz-picker label {
+  font-weight: 600;
+}
+
+.quiz-card {
+  margin-top: 0.8rem;
+  background: #111821;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 0.92rem;
+}
+
+.quiz-options {
+  display: grid;
+  gap: 0.48rem;
+  margin: 0.8rem 0;
+}
+
+.quiz-option {
+  background: #19232d;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  text-align: left;
+}
+
+.quiz-option.correct {
+  background: #143326;
+  border-color: var(--ok);
+}
+
+.quiz-option.wrong {
+  background: #3a1f1f;
+  border-color: var(--danger);
+}
+
+.quiz-result {
+  margin-top: 0.8rem;
+  font-weight: 700;
+  color: #f6d58d;
+}
+
+.hidden {
+  display: none;
+}
+
+.muted {
+  color: var(--ink-dim);
+  margin: 0.45rem 0;
+}
+
+.hint {
+  margin-top: 0.6rem;
+  color: #8ea1b3;
+  font-size: 0.95rem;
+}
+
+code {
+  background: #111821;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 0.08rem 0.28rem;
+  color: #e7edf3;
+}
+
+@media (max-width: 700px) {
+  .flashcard,
+  .flashcard-inner {
+    min-height: 360px;
+  }
+
+  .topbar {
+    border-left-width: 4px;
+  }
+}
